@@ -1,0 +1,20 @@
+# Dados brutos e intermediarios pesados (ultrapassam limite do GitHub)
+dados aneel/
+dados senatran/
+dados_parquet/
+data_warehouse/staging/
+
+# Python / Ambiente virtual
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Sistema Operacional / IDEs
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/

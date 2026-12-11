@@ -1,0 +1,36 @@
+{
+  "stage": "02_load_dw",
+  "started_at": "2026-12-10T04:29:23.687617",
+  "finished_at": "2026-12-10T04:29:37.854944",
+  "postgres_loaded": false,
+  "row_counts": {
+    "dim_tempo": 132,
+    "dim_localidade": 28,
+    "dim_motorizacao": 30,
+    "dim_veiculo": 1,
+    "dim_distribuidora": 115,
+    "dim_estruturatarifaria": 3471,
+    "dim_resolucao": 1016,
+    "fato_vendas": 67608,
+    "fato_tarifa": 220479
+  },
+  "validations": {
+    "fato_vendas_null_fks": 0,
+    "fato_tarifa_null_fks": 0,
+    "distribuidoras_uf_br": 0,
+    "meses_fato_vendas": 129,
+    "frota_mensal_min": 93276237,
+    "frota_mensal_max": 136424856,
+    "anomalias_escala_corrigidas": [
+      {
+        "ano": 2021,
+        "mes": 11,
+        "soma_original": 1135327360,
+        "soma_corrigida": 113532736,
+        "acao": "dividido_por_10"
+      }
+    ],
+    "tarifas_removidas_nao_positivas": 1076,
+    "media_tarifa_aplicacao_kwh": 0.6004748849713962
+  }
+}
